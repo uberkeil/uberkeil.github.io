@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>uberkeil — Personal Website</title>
+  <meta name="description" content="Personal website of uberkeil." />
+  <style>
+    :root{color-scheme: light}
+    body{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      margin:0;
+      padding:0;
+      color:#0f172a;
+      background:#f8fafc;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    header{background:#0ea5a4;color:white;padding:2rem 1rem}
+    .container{max-width:900px;margin:0 auto;padding:2rem}
+    h1{margin:0 0 .25rem;font-size:1.75rem}
+    p.lead{margin:0;color:rgba(255,255,255,0.95)}
+    main{padding:2rem 1rem}
+    .card{background:white;border-radius:8px;padding:1.25rem;box-shadow:0 1px 6px rgba(2,6,23,0.06);margin-bottom:1rem}
+    footer{padding:1rem;text-align:center;color:#64748b;font-size:.9rem}
+    a.button{display:inline-block;background:#083344;color:#fff;padding:.5rem .75rem;border-radius:6px;text-decoration:none;font-weight:600}
+    code{background:rgba(2,6,23,0.04);padding:.15rem .35rem;border-radius:4px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Segoe UI Mono", monospace}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>uberkeil/Kyle Simpson</h1>
+      <p class="lead">Personal website and portfolio.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>This page is currently under construction</p>
+      <p><a class="button" href="https://github.com/uberkeil" target="_blank" rel="noopener">View GitHub profile</a></p>
+    </section>
+
+    <section class="card">
+      <h3>Watch This Space</h3>
+      <ul>
+        <li>Portfolio</li>
+        <li>Tutorials</li>
+        <li>Contact Information</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> uberkeil — Built with GitHub Pages</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
